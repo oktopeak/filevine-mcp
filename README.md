@@ -266,16 +266,6 @@ Every tool call is logged to `~/.oktopeak-filevine/audit.log`:
 
 ---
 
-## Need more than the connector?
-
-The connector is free and stays free. Firms hire us for what is around it: deployment on every attorney's machine, scoped credentials, custom Filevine reporting and intake workflows, and the production software layer when the project-level data model stops fitting the practice.
-
-→ **[Guided MCP Setup](https://oktopeak.com/services/mcp-guided-setup/?utm_source=github&utm_medium=readme&utm_campaign=filevine-mcp&utm_content=bottom-svc)** for the first install · **[Firm Deployment](https://oktopeak.com/services/firm-deployment/?utm_source=github&utm_medium=readme&utm_campaign=filevine-mcp&utm_content=bottom-svc-firm-deployment)** when the whole firm needs it (every attorney as themselves, one audit log, security review) · **[Filevine integration](https://oktopeak.com/services/filevine-integration/?utm_source=github&utm_medium=readme&utm_campaign=filevine-mcp&utm_content=bottom-svc-integration)** for custom builds on the API · [Book a 30-min call](https://calendly.com/office-oktopeak/30min?utm_source=github&utm_medium=readme&utm_campaign=filevine-mcp&utm_content=bottom-call)
-
-Overview with FAQ: [oktopeak.com/filevine-mcp/](https://oktopeak.com/filevine-mcp/?utm_source=github&utm_medium=readme&utm_campaign=filevine-mcp&utm_content=footer-hub)
-
----
-
 ## Development
 
 ### TypeScript
