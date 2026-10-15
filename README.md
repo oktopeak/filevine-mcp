@@ -12,7 +12,7 @@ An open-source MCP (Model Context Protocol) server connecting Claude to Filevine
 >
 > The README below assumes someone comfortable editing a JSON config file. If that's not you or your team, we deploy this for law firms: scoped credentials, audit log wired in, one custom workflow, training.
 >
-> → **[See Guided MCP Setup](https://oktopeak.com/services/mcp-guided-setup/?utm_source=github&utm_medium=readme&utm_campaign=filevine-mcp&utm_content=top-tip-svc)**, or [book a 30-min call](https://calendly.com/office-oktopeak/30min?utm_source=github&utm_medium=readme&utm_campaign=filevine-mcp&utm_content=top-tip-call)
+> → **Whole firm? The Firm Plan: $300 a month.** Set up in your own cloud, every attorney signs in with their own login, one audit log, one automation built for you each month, no setup fee, cancel any time. → [oktopeak.com/firm-plan/](https://oktopeak.com/firm-plan/?utm_source=github&utm_medium=readme&utm_campaign=filevine-mcp&utm_content=top-tip-firmplan), or [book a 30-min call](https://calendly.com/office-oktopeak/30min?utm_source=github&utm_medium=readme&utm_campaign=filevine-mcp&utm_content=top-tip-call)
 
 **Jump to:** [Setup](#setup) · [Available tools](#tools-15-total) · [Compliance & security](#compliance--security) · [Need it deployed for you?](#need-more-than-the-connector) · [Other connectors](#other-connectors-by-oktopeak)
 
@@ -333,8 +333,7 @@ The open-source connector reads your Filevine data and lets Claude work with it.
 
 We help two ways, depending on your scope:
 
-→ **Guided MCP Setup**: We deploy the connector in your firm with scoped credentials, audit log wired into your stack, a custom workflow designed with your team, and training. Scope and pricing tailored to your firm.
-  → [oktopeak.com/services/mcp-guided-setup/](https://oktopeak.com/services/mcp-guided-setup/?utm_source=github&utm_medium=readme&utm_campaign=filevine-mcp&utm_content=footer-svc-guided)
+→ **Whole firm? The Firm Plan: $300 a month.** Set up in your own cloud, every attorney signs in with their own login, one audit log, one automation built for you each month, no setup fee, cancel any time. → [oktopeak.com/firm-plan/](https://oktopeak.com/firm-plan/?utm_source=github&utm_medium=readme&utm_campaign=filevine-mcp&utm_content=footer-firmplan)
 
 → **Filevine Integration**: For custom reporting, project schema work, document and intake automation, and the production software layer around Filevine.
   → [oktopeak.com/services/filevine-integration/](https://oktopeak.com/services/filevine-integration/?utm_source=github&utm_medium=readme&utm_campaign=filevine-mcp&utm_content=footer-svc-filevine)
@@ -367,7 +366,6 @@ This connector is free, MIT licensed, and maintained by [Oktopeak](https://oktop
 - **Tell another firm** running Filevine.
 - **[Leave a review](https://clutch.co/profile/oktopeak)** if we helped you directly.
 - Need it deployed, extended, or maintained for your firm? **[Commercial support](https://oktopeak.com/filevine-mcp/)** — that is what funds the free work.
-- **Firm-wide deployment:** rolling Claude + this connector out to a whole firm (Claude Cowork, multi-user, security review)? See [Firm Deployment](https://oktopeak.com/services/firm-deployment/?utm_source=github&utm_medium=readme&utm_campaign=filevine-mcp&utm_content=firm-deployment).
 
 ## Who we are
 
