@@ -12,7 +12,7 @@ An open-source MCP (Model Context Protocol) server connecting Claude to Filevine
 >
 > The README below assumes someone comfortable editing a JSON config file. If that's not you or your team, we deploy this for law firms: scoped credentials, audit log wired in, one custom workflow, training.
 >
-> → **Whole firm? The Firm Plan: $300 a month.** Set up in your own cloud, every attorney signs in with their own login, one audit log, one automation built for you each month, no setup fee, cancel any time. → [oktopeak.com/firm-plan/](https://oktopeak.com/firm-plan/?utm_source=github&utm_medium=readme&utm_campaign=filevine-mcp&utm_content=top-tip-firmplan), or [book a 30-min call](https://calendly.com/office-oktopeak/30min?utm_source=github&utm_medium=readme&utm_campaign=filevine-mcp&utm_content=top-tip-call)
+> → **Need this set up for the whole firm, or something built on top of it?** Tell us what has to be finished and by when: [oktopeak.com/book/filevine/](https://oktopeak.com/book/filevine/?utm_source=github&utm_medium=readme&utm_campaign=filevine-mcp&utm_content=top-tip)
 
 **Jump to:** [Setup](#setup) · [Available tools](#tools-15-total) · [Compliance & security](#compliance--security) · [Need it deployed for you?](#need-more-than-the-connector) · [Other connectors](#other-connectors-by-oktopeak)
 
@@ -333,7 +333,7 @@ The open-source connector reads your Filevine data and lets Claude work with it.
 
 We help two ways, depending on your scope:
 
-→ **Whole firm? The Firm Plan: $300 a month.** Set up in your own cloud, every attorney signs in with their own login, one audit log, one automation built for you each month, no setup fee, cancel any time. → [oktopeak.com/firm-plan/](https://oktopeak.com/firm-plan/?utm_source=github&utm_medium=readme&utm_campaign=filevine-mcp&utm_content=footer-firmplan)
+→ **Need this set up for the whole firm, or something built on top of it?** Tell us what has to be finished and by when: [oktopeak.com/book/filevine/](https://oktopeak.com/book/filevine/?utm_source=github&utm_medium=readme&utm_campaign=filevine-mcp&utm_content=footer)
 
 → **Filevine Integration**: For custom reporting, project schema work, document and intake automation, and the production software layer around Filevine.
   → [oktopeak.com/services/filevine-integration/](https://oktopeak.com/services/filevine-integration/?utm_source=github&utm_medium=readme&utm_campaign=filevine-mcp&utm_content=footer-svc-filevine)
